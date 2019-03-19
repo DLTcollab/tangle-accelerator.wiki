@@ -106,10 +106,17 @@ POST /transaction
 
 #### Input
 
-| Name            | Type    | Description                                                                                                       |
-| --------------- | ------- | ----------------------------------------------------------------------------------------------------------------- |
-| message         | string  | A message of the transaction.                                                                                     |
-| is_utf8_message | boolean | Either `true` to encode the message from UTF-8 string or `false`  encode the message from ASCII. Default: `false` |
+All inputs are optional, tangle-accelerator would still send a transaction some inputs are not provided.
+
+```
+{
+  "value": 0,
+  "message": "ZBCDKDTCFDTCSCEAQCMDEAHDPCBDVC9DTCRAPCRCRCTC9DTCFDPCHDCDFD",
+  "tag": "POWEREDBYTANGLEACCELERATOR9",
+  "address": "POWEREDBYTANGLEACCELERATOR9999999999999999999999999999999999999999999999999999999"
+}
+
+```
 
 #### Response
 
@@ -193,44 +200,12 @@ Location: https://localhost/bundle/MEWNHACVJNEUEGSEDUYRZSKUIWCYQIEFDGSJBIABBNVCZ
   * [BundleEntry | iotaledger/iota.js](https://github.com/iotaledger/iota.js/blob/next/packages/bundle/src/index.ts)
   * [Bundle Sample | TheTangle.org](https://thetangle.org/bundle/MEWNHACVJNEUEGSEDUYRZSKUIWCYQIEFDGSJBIABBNVCZBSXGIXVIAOSRLDYYQLDSBIABUSHCHQYSZHBY)
 
-### Fetch Bundle Transaction Hashes
-
-```
-GET /bundle/<bundle hash>/hashes
-```
-
-#### Response
-
-```
-Status: 200 OK
-Location: https://localhost/bundle/MEWNHACVJNEUEGSEDUYRZSKUIWCYQIEFDGSJBIABBNVCZBSXGIXVIAOSRLDYYQLDSBIABUSHCHQYSZHBY/hashes
-```
-
-```json=
-[
-  "TGYNOYSQBEXICMVAMLJSBBKUCWNMVLRLLBGYLAAIJSFIMEGAOGRXTMILPOXNYMWAL9XTONTO9BOOA9999",
-  "9UCGMOKCVXNZQOARKHMEH9YLXMTRMIWOTWSXSQOTHGCJNTFJLEZBFFAW9QLWCYAGCLPORDBTAAEUA9999",
-  "CFJITMBJXDGTOGJNRKEJTTOGCCPB9AMKOPZZONKAXYUWOEPAGRAWAPQYJIHWZI9KYWZHZOZCVCPZ99999"
-]
-
-```
-
 ## Tag
 
 ### Fetch Tag Transactions
 ```
 GET /tag/<tag hash>
 ```
-==Fetch transaction hashes only? or transaction information==
-#### Response
-
-```json=
-[
-  {
-  }
-]
-```
-
 ---
 
 ## Tips
