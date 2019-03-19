@@ -210,7 +210,6 @@ GET /tag/<tag hash>
 ### Fetch Pair Tips
 
 Based on `GetTransactionToApproved`
-* ~~Includes: Mode 0(GetTransactionToApproved) and Mode 1(Empty Transaction)~~
 
 ```
 GET /tips/pair
