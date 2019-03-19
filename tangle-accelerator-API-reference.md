@@ -1,5 +1,3 @@
-# Tangle-Accelerator Core API
-
 ### Architecture
 ![https://i.imgur.com/of48w4w.png](https://i.imgur.com/of48w4w.png)
 
