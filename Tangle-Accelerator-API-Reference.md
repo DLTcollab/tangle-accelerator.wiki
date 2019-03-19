@@ -1,5 +1,3 @@
-### Architecture
-![https://i.imgur.com/of48w4w.png](https://i.imgur.com/of48w4w.png)
 
 Resource: `Address`, `Transaction`, `Bundle`, `Tag`, `Tips`
 
