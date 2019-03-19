@@ -150,7 +150,6 @@ Location: https://localhost/transaction
 }
 ```
 
-==How to encode the UTF-8 string into Trytes?==
  - Candidates:
    - [Tryte-UTF8-JSON-Codec/codec.js at master · pRizz/Tryte-UTF8-JSON-Codec](https://github.com/pRizz/Tryte-UTF8-JSON-Codec/blob/master/lib/codec.js)
    - [trytes - npm](https://www.npmjs.com/package/trytes)
