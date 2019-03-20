@@ -10,10 +10,6 @@
 
   `GET`
   
-* **URL Params**
-
-  None
-
 * **Data Params**
 
   None
