@@ -1,7 +1,7 @@
 
 Resource: `Address`, `Transaction`, `Bundle`, `Tag`, `Tips`
 
-For `POST`, `PATCH`, `PUT`, and `DELETE` requests, parameters not included in the URL should be encoded as JSON with a Content-Type of `application/json:`
+For `POST`, `GET` and `OPTIONS` requests, parameters not included in the URL should be encoded as JSON with a Content-Type of `application/json:`
 
 ## Errors
 
@@ -15,7 +15,7 @@ Status: 400 Bad Request
 
 ```json=
 {
-  "message": "Invalid path"
+  "message": "Invalid request header"
 }
 ```
 
@@ -30,7 +30,18 @@ Location: https://localhost/transaction/QXYDRDCFUFQJUCZXJXZKLCSSOLCWUSTJU9GEMITM
 
 ```json
 {
-  "message": "Transaction Not Found"
+  "message": "Request Not Found"
+}
+```
+
+### Error occurs when processing
+```json=
+Status: 500 Internal Service Error 
+```
+
+```json
+{
+  "message": "Internal service error"
 }
 ```
 
