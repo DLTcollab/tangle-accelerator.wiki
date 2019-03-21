@@ -10,12 +10,14 @@ POST /transaction
 
 All inputs are optional, tangle-accelerator would still send a transaction even with some inputs are not provided.
 
+```
 {
   "value": 0,
   "message": "ZBCDKDTCFDTCSCEAQCMDEAHDPCBDVC9DTCRAPCRCRCTC9DTCFDPCHDCDFD",
   "tag": "POWEREDBYTANGLEACCELERATOR9",
   "address": "POWEREDBYTANGLEACCELERATOR9999999999999999999999999999999999999999999999999999999"
 }
+```
 
 #### Response
 
