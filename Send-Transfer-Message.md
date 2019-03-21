@@ -1,6 +1,6 @@
 ### Send transfer to tangle
 
-Build the transfer bundle from request and broadcast to the tangle. Input fields include address, value, tag, and message. This API would also try to find the transactions after bundle sent. header of Content-Type with `application/json` is required.
+Build the transfer bundle from request and broadcast to the tangle. Input fields include address, value, tag, and message. This API would also try to find the transactions after bundle sent. **Header of Content-Type with `application/json` is required.**
 
 ```
 POST /transaction
