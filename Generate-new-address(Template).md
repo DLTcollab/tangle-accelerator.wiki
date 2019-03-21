@@ -13,3 +13,9 @@ GET /address
 }
 ```
 
+#### Sample
+
+```shell
+curl -X GET \
+  http://node.deviceproof.org:5566/address
+```
