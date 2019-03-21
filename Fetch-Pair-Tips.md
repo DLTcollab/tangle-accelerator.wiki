@@ -1,0 +1,33 @@
+### Return a pair of tips
+
+Get two tips by calling getTransactionToApprove. This would return a list of two transaction hashes in json format.
+
+```
+GET /tips/pair
+```
+#### Response
+
+```json=
+{
+  "tips":
+  [
+    "TGYNOYSQBEXICMVAMLJSBBKUCWNMVLRLLBGYLAAIJSFIMEGAOGRXTMILPOXNYMWAL9XTONTO9BOOA9999",
+    "CFJITMBJXDGTOGJNRKEJTTOGCCPB9AMKOPZZONKAXYUWOEPAGRAWAPQYJIHWZI9KYWZHZOZCVCPZ99999"
+  ]
+}
+```
+
+#### Sample
+
+```shell
+$ curl http://node.deviceproof.org:5566/tips/pair \
+    -X GET
+
+{
+  "tips":
+  [
+    "TGYNOYSQBEXICMVAMLJSBBKUCWNMVLRLLBGYLAAIJSFIMEGAOGRXTMILPOXNYMWAL9XTONTO9BOOA9999",
+    "CFJITMBJXDGTOGJNRKEJTTOGCCPB9AMKOPZZONKAXYUWOEPAGRAWAPQYJIHWZI9KYWZHZOZCVCPZ99999"
+  ]
+}
+```
