@@ -17,3 +17,6 @@
  [Fetch Pair Tips](Fetch-Pair-Tips)
 
  [Fetch All Tips](Fetch-All-Tips)
+
+# Errors
+ [Errors](Errors)
