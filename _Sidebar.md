@@ -1,7 +1,7 @@
 # Address
  [Generate Address](Generate-Address)
 
-# Bundle
+# MAM
 
 # Tag
  [Fetch Transactions Hash](Fetch-Transactions-Hash-by-Tag)
