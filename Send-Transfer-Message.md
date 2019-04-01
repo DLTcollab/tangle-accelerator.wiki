@@ -6,9 +6,18 @@ Build the transfer bundle from request and broadcast to the tangle. Input fields
 POST /transaction
 ```
 
-#### Input data
+#### Parameters
 
 All inputs are optional, tangle-accelerator would still send a transaction even with some inputs are not provided.
+
+| Name    | Type    | Description                                                                    |
+| ------- | ------- | ------------------------------------------------------------------------------ |
+| value   | integer | **Optional.** The amount of the IOTA currency will be sent.                    |
+| messgae | string  | **Optional.** The message of the transaction in Trytes format.                 |
+| tag     | string  | **Optional.** The tag of transation.                                           |
+| address | string  | **Optional.** The address of the receiver where IOTA currency will be sent to. |
+
+#### Sample Input
 
 ```
 {
@@ -19,17 +28,7 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 }
 ```
 
-#### Parameters
-
-| Name    | Type    | Description                                                                    |
-| ------- | ------- | ------------------------------------------------------------------------------ |
-| value   | integer | **Optional.** The amount of the IOTA currency will be sent.                    |
-| messgae | string  | **Optional.** The message of the transaction in Trytes format.                 |
-| tag     | string  | **Optional.** The tag of transation.                                           |
-| address | string  | **Optional.** The address of the receiver where IOTA currency will be sent to. |
-
-
-#### Response
+#### Sample Response
 
 ```json=
 {
