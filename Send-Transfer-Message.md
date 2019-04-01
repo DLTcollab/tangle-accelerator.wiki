@@ -51,7 +51,7 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 }
 ```
 
-#### Sample
+#### curl Example
 
 ```shell
 $ curl http://node.deviceproof.org:5566/transaction/ \
