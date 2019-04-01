@@ -1,3 +1,4 @@
+- [Introduction](Home)
 - [Error Handling](Errors)
 - Address
   - [Generate Address](Generate-Address)
