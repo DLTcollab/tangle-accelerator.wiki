@@ -19,6 +19,16 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 }
 ```
 
+#### Parameters
+
+| Name    | Type    | Description                                                                    |
+| ------- | ------- | ------------------------------------------------------------------------------ |
+| value   | integer | **Optional.** The amount of the IOTA currency will be sent.                    |
+| messgae | string  | **Optional.** The message of the transaction in Trytes format.                 |
+| tag     | string  | **Optional.** The tag of transation.                                           |
+| address | string  | **Optional.** The address of the receiver where IOTA currency will be sent to. |
+
+
 #### Response
 
 ```json=
