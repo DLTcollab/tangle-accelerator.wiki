@@ -10,12 +10,13 @@ POST /transaction
 
 All inputs are optional, tangle-accelerator would still send a transaction even with some inputs are not provided.
 
-| Name    | Type    | Description                                                                |
-| ------- | ------- | -------------------------------------------------------------------------- |
-| value   | integer | **Optional.** Amount of the IOTA currency will be sent.                    |
-| message | string  | **Optional.** Message of the transaction in Trytes format.                 |
-| tag     | string  | **Optional.** Tag of transations into several classification.              |
-| address | string  | **Optional.** Address of the receiver where IOTA currency will be sent to. |
+| Name           | Type    | Description                                                                                                    |
+| -------------- | ------- | -------------------------------------------------------------------------------------------------------------- |
+| value          | integer | **Optional.** Amount of the IOTA currency will be sent.                                                        |
+| message        | string  | **Optional.** Message of the transaction in Trytes format.                                                     |
+| message_format | string  | **Optional.** Treating `message` field as specified format. Can be one of `ascii` or `tytes`. Default: `ascii` |
+| tag            | string  | **Optional.** Tag of transations into several classification.                                                  |
+| address        | string  | **Optional.** Address of the receiver where IOTA currency will be sent to.                                     |
 
 #### Sample Input
 
