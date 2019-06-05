@@ -1,4 +1,3 @@
-PHP Sample with Guzzle 6
 1. Install the Guzzle 6 with the PHP/Composer
 ```bash
 $ composer require guzzlehttp/guzzle:~6.0
