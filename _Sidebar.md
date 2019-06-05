@@ -11,3 +11,5 @@
 - Tips
   - [Fetch Pair Tips](Fetch-Pair-Tips)
   - [Fetch All Tips](Fetch-All-Tips)
+- Samples
+  - [PHP with Guzzle 6](PHP-with-Guzzle-6)
