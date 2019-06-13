@@ -56,8 +56,8 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 
 ```shell
 $ curl http://node.deviceproof.org:5566/transaction/ \
-    -X POST
-    -H 'Content-Type: application/json'
+    -X POST \
+    -H 'Content-Type: application/json' \
     -d '{"value": 0, "message": "ZBCDKDTCFDTCSCEAQCMDEAHDPCBDVC9DTCRAPCRCRCTC9DTCFDPCHDCDFD", "tag": "POWEREDBYTANGLEACCELERATOR9", "address": "POWEREDBYTANGLEACCELERATOR9999999999999999999999999999999999999999999999999999999"}'
 
 {
