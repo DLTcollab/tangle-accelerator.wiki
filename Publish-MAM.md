@@ -29,6 +29,9 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 #### Sample Response
 
 ```json=
+{
+  "channel":"TDZSTWLNTKQSTPEKEPDHIXBECECXIAPQFAXBUJCQC9VPNUOHQAZAYECQFIN9SQSWFCHLDTCZJOJPQWZJS","bundle_hash":"MBY9ODOP9ESYFDLJTDDQL9SFYRCHT9GEUTCEKB9NTDTUJHQZT9IIJXYAZ9LREZYJJBVQFK9ACXEKQYRUX"
+}
 ```
 
 #### curl Example
