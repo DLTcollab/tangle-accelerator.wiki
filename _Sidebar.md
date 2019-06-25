@@ -2,6 +2,8 @@
 - [Error Handling](Errors)
 - Address
   - [Generate Address](Generate-Address)
+- MAM
+  - [Publish MAM](Publish-MAM)
 - Tag
   - [Fetch Transactions Hash](Fetch-Transactions-Hash-by-Tag)
   - [Fetch Transaction Information](Fetch-Transaction-Information-by-Tag)
