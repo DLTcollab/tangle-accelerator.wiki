@@ -35,7 +35,7 @@
 
 ---
 
-### Deprecared API
+### Deprecated API
 
 - Address
   - [Generate Address](Generate-Address-Deprecated)
