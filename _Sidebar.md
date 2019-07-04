@@ -19,6 +19,7 @@
 
 #### Experience API
 
+- [IRI Proxy API](IRI-Proxy-API)
 - [Publish MAM](Publish-MAM)
 
 #### Samples
