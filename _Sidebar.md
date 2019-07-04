@@ -3,11 +3,11 @@
 - [Introduction](Home)
 - [Error Handling](Errors)
 
-#### API Reference
+### API Reference
 
-- Address
+#### Address
   - [Generate Address](Generate-Address)
-- Tag
+#### Tag
   - [Fetch Transactions Hash](Fetch-Transactions-Hash-by-Tag)
   - [Fetch Transaction Information](Fetch-Transaction-Information-by-Tag)
 - Transaction
