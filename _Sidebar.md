@@ -21,9 +21,9 @@
 - Samples
   - [PHP with Guzzle 6](PHP-with-Guzzle-6)
 
-#### Deprecared API
-
 ---
+
+#### Deprecared API
 
 - Address
   - [Generate Address](Generate-Address)
