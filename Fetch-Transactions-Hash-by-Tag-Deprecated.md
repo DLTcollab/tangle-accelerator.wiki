@@ -1,0 +1,22 @@
+### Return transaction hash with given transaction tag
+
+Explore transaction hash with the given transaction tag. This would return a transaction hash list.
+
+```
+GET /tag/<transaction tag>/hashes
+```
+#### Response
+
+```json=
+{
+  "hashes": ["JDXAQAWQQKCYHEJXDJQAVQIJM9NBRF9ZNL9DVNJQVRVSENYPEN9XLZP9SIFVHUDIPOVOPLJLLJUY99999","JDXAQAWQQKCYHEJXDJQAVQIJM9NBRF9ZNL9DVNJQVRVSENYPEN9XLZP9SIFVHUDIPOVOPLJLLJUY99999"]
+}
+```
+
+#### Sample
+```shell
+$ curl http://node.deviceproof.org:5566/tag/POWEREDBYTANGLEACCELERATOR9/hashes \
+    -X GET
+
+{"hashes":["AJKYELBLLYZFOBNBIVINJQBSKNJWOVYNSWXOEBHICUPVJVH9VBZBANTCLGALWIVNOXFTSI9QOXMS99999","QMRPFMPQPBAMKQNFDNKQWLQMWWY9GMYLTGDBHKPZDEQOKZCYXJMZFDSTTJPDTLHOUMILQWKQJIEZA9999", ...]}
+```

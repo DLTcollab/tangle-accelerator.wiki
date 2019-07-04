@@ -30,15 +30,15 @@
 #### Deprecared API
 
 - Address
-  - [Generate Address](Generate-Address)
+  - [Generate Address](Generate-Address-Deprecated)
 - MAM
-  - [Publish MAM](Publish-MAM)
+  - [Publish MAM](Publish-MAM-Deprecated)
 - Tag
-  - [Fetch Transactions Hash](Fetch-Transactions-Hash-by-Tag)
-  - [Fetch Transaction Information](Fetch-Transaction-Information-by-Tag)
+  - [Fetch Transactions Hash](Fetch-Transactions-Hash-by-Tag-Deprecated)
+  - [Fetch Transaction Information](Fetch-Transaction-Information-by-Tag-Deprecated)
 - Transaction
-  - [Fetch Transaction Information](Fetch-Transaction-Information)
-  - [Send Transfer Message](Send-Transfer-Message)
+  - [Fetch Transaction Information](Fetch-Transaction-Information-Deprecated)
+  - [Send Transfer Message](Send-Transfer-Message-Deprecated)
 - Tips
-  - [Fetch Pair Tips](Fetch-Pair-Tips)
-  - [Fetch All Tips](Fetch-All-Tips)
+  - [Fetch Pair Tips](Fetch-Pair-Tips-Deprecated)
+  - [Fetch All Tips](Fetch-All-Tips-Deprecated)
