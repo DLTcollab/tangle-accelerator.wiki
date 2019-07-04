@@ -18,7 +18,7 @@
 - MAM
   - [Publish MAM](Publish-MAM)
 
-#### Samples
+### Samples
 
 - [PHP with Guzzle 6](PHP-with-Guzzle-6)
 
