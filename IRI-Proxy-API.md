@@ -1,6 +1,6 @@
 ### IRI Proxy API
 
-> :bangbang: This is an `Experimental API`, it might be changed in the future, you shall not use them in the production. :bangbang:
+> ⚠️ This is an `Experimental API`, it might be changed in the future, you shall not use them in the production.
 
 This API will forward the incoming request to the IRI API. You could follow the [IOTA IRI API Reference](https://docs.iota.org/docs/iri/0.1/references/api-reference) to get more details.
 
