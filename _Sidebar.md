@@ -24,7 +24,7 @@
 
 ---
 
-#### API Reference (Next)
+#### API Reference (Upcoming)
 
 - Address
   - [Generate Address](Generate-Address)
