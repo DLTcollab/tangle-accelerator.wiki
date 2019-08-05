@@ -2,6 +2,8 @@
 
 Explore transaction information with given transaction tag. This would return a transaction object list in json format instead of raw trytes.
 
+> Tag is 27-[trytes](https://docs.iota.org/docs/dev-essentials/0.1/references/tryte-alphabet) characters, e.g. `POWEREDBYTANGLEACCELERATOR9`
+
 ```
 GET /tag/<transaction tag>
 ```
