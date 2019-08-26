@@ -16,7 +16,7 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 | -------------- | ------- | -------------------------------------------------------------------------------------------------------------- |
 | prng           | integer | **Optional.** A 81 long Trytes used for mam channel generation.                                                         |
 | message        | string  | Message payload of the MAM packet in ASCII.                                                     |
-| channel_ord    | integer | **Optional.** Specify the channel order. 0 by default.                                                 |
+| order          | integer | **Optional.** Specify the channel order. 0 by default.                                                 |
 
 #### Sample Input
 
@@ -24,7 +24,7 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 {
   "prng": "JDXAQAWQQKCYHEJXDJQAVQIJM9NBRF9ZNL9DVNJQVRVSENYPEN9XLZP9SIFVHUDIPOVOPLJLLJUY99999",
   "message": "Hello World!",
-  "channel_ord": 0,
+  "order": 0,
 }
 ```
 
