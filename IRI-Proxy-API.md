@@ -2,7 +2,7 @@
 
 > ⚠️ This is an `Experimental API`, it might be changed in the future, you shall not use them in the production.
 
-This API will forward the incoming request to the IRI API. You could follow the [IOTA IRI API Reference](https://docs.iota.org/docs/iri/0.1/references/api-reference) to get more details.
+This API will forward the incoming request to the IRI API. You could follow the [IOTA IRI API Reference](https://docs.iota.org/docs/node-software/0.1/iri/references/api-reference) to get more details.
 
 The requests shall include the `X-IOTA-API-Version: 1` HTTP header.
 
