@@ -17,7 +17,7 @@
   - [Fetch Pair Tips](Fetch-Pair-Tips)
   - [Fetch All Tips](Fetch-All-Tips)
 
-#### Experimental API
+#### Experimental APIs
 
 - [IRI Proxy API](IRI-Proxy-API)
 - [Publish MAM](Publish-MAM)
