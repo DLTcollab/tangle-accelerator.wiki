@@ -1,6 +1,6 @@
 ### Return transaction object with given transaction hash
 
-Explore transaction hash information with given transaction haash. This would return whole transaction object details in json format instead of raw trytes.
+Explore transaction hash information with given transaction hash. This would return whole transaction object details in json format instead of raw trytes.
 
 ```
 GET /transaction/<transaction hash>
