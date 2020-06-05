@@ -42,7 +42,7 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 
 #### curl Example
 
-```shell
+```shell=
 $ curl node.deviceproof.org:5566/mam/send \
     -X POST \
     -H 'Content-Type: application/json' \
