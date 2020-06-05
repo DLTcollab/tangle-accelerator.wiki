@@ -6,7 +6,7 @@
 #### API Reference
 
 - Address
-  - [Generate Address](Generate-Address)
+  - [Generate Address (deprecated)](Generate-Address)
 - Tag
   - [Fetch Transactions Hash](Fetch-Transactions-Hash-by-Tag)
   - [Fetch Transaction Information](Fetch-Transaction-Information-by-Tag)
@@ -14,8 +14,8 @@
   - [Fetch Transaction Information](Fetch-Transaction-Information)
   - [Send Transfer Message](Send-Transfer-Message)
 - Tips
-  - [Fetch Pair Tips](Fetch-Pair-Tips)
-  - [Fetch All Tips](Fetch-All-Tips)
+  - [Fetch Pair Tips (deprecated)](Fetch-Pair-Tips)
+  - [Fetch All Tips (deprecated)](Fetch-All-Tips)
 
 #### Experimental APIs
 
