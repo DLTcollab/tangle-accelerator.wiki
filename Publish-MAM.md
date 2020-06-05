@@ -22,9 +22,12 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 
 ```
 {
-  "prng": "JDXAQAWQQKCYHEJXDJQAVQIJM9NBRF9ZNL9DVNJQVRVSENYPEN9XLZP9SIFVHUDIPOVOPLJLLJUY99999",
-  "message": "Hello World!",
-  "order": 0,
+	"x-api-key": "3bff60110c9f0e40628031b16dfefe2eb45a6b0c2237b49ef5109f9aa8eb19a8",
+	"data": {
+		"seed": "QBFXQETKSHDYPFUDO9ILVCAVQIXOHXKCECZYFLPBNVIX9JUXQZJE9URQEEUWPWYZOIACTCGZX9IDIODCA",
+		"message": "this is testing message"
+	},
+	"protocol": "MAM_V1"
 }
 ```
 
