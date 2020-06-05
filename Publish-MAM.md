@@ -14,7 +14,8 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 
 | Name           | Type    | Description                                                                                                    |
 | -------------- | ------- | -------------------------------------------------------------------------------------------------------------- |
-| prng           | integer | **Optional.** A 81 long Trytes used for mam channel generation.                                                         |
+| x-api-key           | string | **Optional.** API token for Alfred.                                                         |
+
 | message        | string  | Message payload of the MAM packet in ASCII.                                                     |
 | order          | integer | **Optional.** Specify the channel order. 0 by default.                                                 |
 
@@ -45,9 +46,9 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 #### curl Example
 
 ```shell
-$ curl http://node.deviceproof.org:5566/mam/ \
+$ curl node.deviceproof.org:5566/mam/send \
     -X POST \
     -H 'Content-Type: application/json' \
-    -d '{"prng": "JDXAQAWQQKCYHEJXDJQAVQIJM9NBRF9ZNL9DVNJQVRVSENYPEN9XLZP9SIFVHUDIPOVOPLJLLJUY99999","message": "Hello World!","channel_ord": 0}'
+    -d '{"x-api-key": "3bff60110c9f0e40628031b16dfefe2eb45a6b0c2237b49ef5109f9aa8eb19a8","data": {"seed": "QBFXQETKSHDYPFUDO9ILVCAVQIXOHXKCECZYFLPBNVIX9JUXQZJE9URQEEUWPWYZOIACTCGZX9IDIODCA","message": "this is testing message"},"protocol": "MAM_V1"}'
 
 ```
