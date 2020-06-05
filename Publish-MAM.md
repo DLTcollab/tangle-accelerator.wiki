@@ -12,13 +12,12 @@ POST /mam/send
 
 All inputs are optional, tangle-accelerator would still send a transaction even with some inputs are not provided.
 
-| Name           | Type    | Description                                                                                                    |
-| -------------- | ------- | -------------------------------------------------------------------------------------------------------------- |
-| x-api-key           | string | **Optional.** API token for Alfred.                                                         |
-
-| message        | string  | Message payload of the MAM packet in ASCII.                                                     |
-| order          | integer | **Optional.** Specify the channel order. 0 by default.                                                 |
-
+| Name           | Type    | Description                                                 |
+| -------------- | ------- | ----------------------------------------------------------- |
+| x-api-key      | string  | **Optional.** API token for Alfred.                         |
+| seed           | string  | API token for Alfred.                                       |
+| message        | string  | Message payload of the MAM packet in ASCII.                 |
+| protocol       | string  | The protocol the current request used.                      |
 #### Sample Input
 
 ```
