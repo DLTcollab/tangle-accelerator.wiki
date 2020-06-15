@@ -1,6 +1,6 @@
 ### Return transaction object list with given transaction tag
 
-Explore transaction information with given transaction tag. This would return a transaction object list in json format instead of raw trytes. The maximum response transaction object number is 100 transaction objects.  
+Explore transaction information with given transaction tag. This would return a transaction object list in json format instead of raw trytes. The maximum response transaction object number is 100 transaction objects. The cclient in [iota.c](https://github.com/iotaledger/iota.c) is not able to afford too many requested transaction hashes in `get_trytes` API.
 
 > Tag is 27-[trytes](https://docs.iota.org/docs/dev-essentials/0.1/references/tryte-alphabet) characters, e.g. `POWEREDBYTANGLEACCELERATOR9`
 
