@@ -13,7 +13,7 @@
 - Transaction
   - [Fetch Transaction Information](Fetch-Transaction-Information)
   - [Send Transfer Message](Send-Transfer-Message)
-- Tips
+- Tips (deprecated)
   - [Fetch Pair Tips (deprecated)](Fetch-Pair-Tips)
   - [Fetch All Tips (deprecated)](Fetch-All-Tips)
 
