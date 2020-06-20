@@ -20,7 +20,7 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 
 #### Sample Input
 
-```
+```json
 {
   "value": 0,
   "message": "ZBCDKDTCFDTCSCEAQCMDEAHDPCBDVC9DTCRAPCRCRCTC9DTCFDPCHDCDFD",
@@ -49,6 +49,14 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
   "attachment_timestamp_lower_bound": 0,
   "attachment_timestamp_upper_bound": 3812798742493,
   "nonce": "P999999999IIDB9999999999999"
+}
+```
+
+#### Sample Response in Full Node Errors
+```
+{
+	"uuid": "123e4567-e89b-12d3-a456-426655440000",
+	"address": "THIS9IS9AN9ADDRESS9USED9BY9TAGNLEACCELERATOR9999999999999999999999999999999999999"
 }
 ```
 
