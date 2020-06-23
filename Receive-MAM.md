@@ -10,10 +10,10 @@ POST /mam/recv
 
 All inputs are optional, tangle-accelerator would still send a transaction even with some inputs are not provided.
 
-| Name           | Type    | Description                                                 |
-| -------------- | ------- | ----------------------------------------------------------- |
-| chid           | string  | The channel ID the message exist in.                        |
-| protocol       | string  | The protocol the current request used.                      |
+| Name           | Type    | Description                                                           |
+| -------------- | ------- | -----------------------------------------------------------           |
+| chid           | string  | The channel ID the message exist in. It is 81 trytes long string.     |
+| protocol       | string  | The protocol the current request used. Now we support only `MAM_v1`.  |
 
 #### Sample Input
 
@@ -28,9 +28,20 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 
 #### Sample Response
 
+##### Channel is still available
+
 ```json=
 {
-	"payload": ["this is testing message"]
+	"payload": ["This is message No1", "This is message No2"]
+}
+```
+
+##### Run out channel capacity
+
+```json=
+{
+	"payload": ["This is message No1", "This is message No2", "This is message No3"],
+	"chid1": "THIS9IS9AN9ADDRESS9USED9BY9TAGNLEACCELERATOR9999999999999999999999999999999999999"
 }
 ```
 
