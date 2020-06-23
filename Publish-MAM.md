@@ -10,12 +10,13 @@ POST /mam/send
 
 All inputs are optional, tangle-accelerator would still send a transaction even with some inputs are not provided.
 
-| Name           | Type    | Description                                                 |
-| -------------- | ------- | ----------------------------------------------------------- |
-| x-api-key      | string  | **Optional.** API token for Alfred.                         |
-| seed           | string  | API token for Alfred.                                       |
-| message        | string  | Message payload of the MAM packet in ASCII.                 |
-| protocol       | string  | The protocol the current request used.                      |
+| Name           | Type    | Description                                                             |
+| -------------- | ------- | -----------------------------------------------------------             |
+| x-api-key      | string  | **Optional.** API token for Alfred.                                     |
+| seed           | string  | API token for Alfred. It is a 81 trytes string.                         |
+| message        | string  | Message payload of the MAM packet in ASCII. Arbitrary length string.    |
+| protocol       | string  | The protocol the current request used. Now only `MAM_V1` is supported.  |
+
 #### Sample Input
 
 ```json
@@ -30,6 +31,7 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 ```
 
 #### Sample Response
+
 
 ```json
 {
