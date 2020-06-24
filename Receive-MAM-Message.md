@@ -1,4 +1,4 @@
-### Receive Masked Authenticated Message
+## Receive Masked Authenticated Message
 
 In this API, tangle-accelerator provides user ability to fetch all messages under a unique channel. This API will return the ID of next channel (chid1).  **Header of Content-Type with `application/json` is required.**
 
@@ -6,16 +6,16 @@ In this API, tangle-accelerator provides user ability to fetch all messages unde
 POST /mam/recv
 ```
 
-#### Parameters
+### Request
 
-All inputs are optional, tangle-accelerator would still send a transaction even with some inputs are not provided.
+#### Parameters
 
 | Name           | Type    | Description                                                           |
 | -------------- | ------- | -----------------------------------------------------------           |
-| chid           | string  | The channel ID the message exist in. It is 81 trytes long string.     |
+| chid           | string  | The channel ID the message exist in. It is an 81-trytes long string.  |
 | protocol       | string  | The protocol the current request used. Now we support only `MAM_v1`.  |
 
-#### Sample Input
+#### Sample Request
 
 ```json=
 {
@@ -25,6 +25,15 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 	"protocol": "MAM_V1"
 }
 ```
+
+### Response
+
+#### Result
+
+| Name           | Type    | Description                                                                                                    |
+| -------------- | ------- | -------------------------------------------------------------------------------------------------------------- |
+| payload        | array   | A array which is composed of several messages. Each element in this array is the message in the query Channel  |
+| chid1          | string  | Channel ID of next Channel. It would be returned when the current fetched channel is full of Messages          |
 
 #### Sample Response
 
@@ -45,7 +54,7 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 }
 ```
 
-#### curl Example
+### curl Example
 
 ```shell
 $ curl http://node.deviceproof.org:5566/mam/recv \
