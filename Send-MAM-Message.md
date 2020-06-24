@@ -1,23 +1,22 @@
-### Publish Masked Authenticated Message
+## Sending Masked Authenticated Message
 
-Masked Authenticated Message let you create a channel and publish message stream within. In this API, tangle-accelerator provides user ability to create a unique channel and broadcast a message which is capable more than one transaction length. After the mam bundle is wrapped up, tangle-accelerator will broadcast it to the tangle and return the bundle hash and channel id back to users.  **Header of Content-Type with `application/json` is required.**
+Masked Authenticated Message let you create a channel and publish message stream within. In this API, tangle-accelerator provides user ability to create a unique channel stream and broadcast a message whose size can be bigger than one transaction. After the MAM bundle has been wrapped up, tangle-accelerator will broadcast it to the tangle and return the bundle hash and channel id back to users.  **Header of Content-Type with `application/json` is required.**
 
-```
+```shell
 POST /mam/send
 ```
+### Request
 
 #### Parameters
-
-All inputs are optional, tangle-accelerator would still send a transaction even with some inputs are not provided.
 
 | Name           | Type    | Description                                                             |
 | -------------- | ------- | -----------------------------------------------------------             |
 | x-api-key      | string  | **Optional.** API token for Alfred.                                     |
-| seed           | string  | API token for Alfred. It is a 81 trytes string.                         |
+| seed           | string  | Channel root seed. It is an 81-trytes string.                           |
 | message        | string  | Message payload of the MAM packet in ASCII. Arbitrary length string.    |
 | protocol       | string  | The protocol the current request used. Now only `MAM_V1` is supported.  |
 
-#### Sample Input
+#### Sample Request
 
 ```json
 {
@@ -30,8 +29,17 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 }
 ```
 
-#### Sample Response
+### Response
 
+#### Result
+
+| Name           | Type    | Description                                                             |
+| -------------- | ------- | -----------------------------------------------------------             |
+| bundle_hash    | string  | The hash of IOTA transaction bundle. It is an 81-trytes string.         |
+| chid           | string  | Channel ID. It is an 81-trytes string.                                  |
+| msg_id         | string  | Message ID which is unique under a channel. It is an 21-trytes string.  |
+
+#### Sample Response
 
 ```json
 {
@@ -42,7 +50,7 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 ```
 
 
-#### curl Example
+### curl Example
 
 ```shell
 $ curl node.deviceproof.org:5566/mam/send \
