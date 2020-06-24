@@ -20,5 +20,6 @@
 #### Experimental APIs
 
 - [IRI Proxy API](IRI-Proxy-API)
-- [Publish MAM](Publish-MAM)
-- [Receive MAM](Receive-MAM)
+- [MAM](MAM)
+  - [Send MAM Message](Send-MAM-Message)
+  - [Receive MAM Message](Receive-MAM-Message)
