@@ -10,10 +10,10 @@ POST /mam/recv
 
 #### Parameters
 
-| Name           | Type    | Description                                                           |
-| -------------- | ------- | -----------------------------------------------------------           |
-| chid           | string  | The channel ID the message exist in. It is an 81-trytes long string.  |
-| protocol       | string  | The protocol the current request used. Now we support only `MAM_v1`.  |
+| Name           | Type    | Required or Optional        | Description                                                           |
+| -------------- | ------- | --------------------------- | -----------------------------------------------------------           |
+| chid           | string  | Required                    | The channel ID the message exist in. It is an 81-trytes long string.  |
+| protocol       | string  | Required                    | The protocol the current request used. Now we support only `MAM_v1`.  |
 
 #### Sample Request
 
@@ -63,3 +63,11 @@ $ curl http://node.deviceproof.org:5566/mam/recv \
     -d '{"data_id": {"chid": "9UISEXBYMDSXOHRRWBHAFOI9TLEZZCOQXTQO9KVBDGGHCP9ITEOQRAGUKXWFTEWLWMUKFLN9IWFFYCXZM"},"protocol": "MAM_V1"
 }'
 ```
+
+### Errors
+
+In the following conditions that a client who send a request will receive an HTTP error code `400` and JSON object in response body.
+
+* The absence of any required field
+* `chid` field is less than 81 trytes
+
