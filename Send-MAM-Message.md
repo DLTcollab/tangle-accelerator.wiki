@@ -61,7 +61,7 @@ $ curl node.deviceproof.org:5566/mam/send \
 
 ### Errors
 
-In the following conditions that a client who send a request will receive an HTTP error and JSON object in response body.
+In the following conditions that a client who send a request will receive an HTTP error code `400` and JSON object in response body.
 
 * The absence of any required field
 * `seed` field is less than 81 trytes
