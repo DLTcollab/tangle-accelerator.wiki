@@ -9,12 +9,12 @@ POST /mam/send
 
 #### Parameters
 
-| Name           | Type    | Description                                                             |
-| -------------- | ------- | -----------------------------------------------------------             |
-| x-api-key      | string  | **Optional.** API token for Alfred.                                     |
-| seed           | string  | Channel root seed. It is an 81-trytes string.                           |
-| message        | string  | Message payload of the MAM packet in ASCII. Arbitrary length string.    |
-| protocol       | string  | The protocol the current request used. Now only `MAM_V1` is supported.  |
+| Name           | Type   | Required or Optional | Description                                                             |
+| -------------- |--------|----------------------| ----------------------------------------------------------------------- |
+| x-api-key      | string | Optional             | API token for Alfred.                                                   |
+| seed           | string | Required             | Channel root seed. It is an 81-trytes string.                           |
+| message        | string | Required             | Message payload of the MAM packet in ASCII. Arbitrary length string.    |
+| protocol       | string | Required             | The protocol the current request used. Now only `MAM_V1` is supported.  |
 
 #### Sample Request
 
@@ -58,3 +58,11 @@ $ curl node.deviceproof.org:5566/mam/send \
     -H 'Content-Type: application/json' \
     -d '{"x-api-key": "3bff60110c9f0e40628031b16dfefe2eb45a6b0c2237b49ef5109f9aa8eb19a8","data": {"seed": "QBFXQETKSHDYPFUDO9ILVCAVQIXOHXKCECZYFLPBNVIX9JUXQZJE9URQEEUWPWYZOIACTCGZX9IDIODCA","message": "this is testing message"},"protocol": "MAM_V1"}'
 ```
+
+### Errors
+
+In the following conditions that a client who send a request will receive an HTTP error and JSON object in response body.
+
+* The absence of any required field
+* `seed` field is less than 81 trytes
+* `protocol` field is filled with not supported standard (currently tangle-accelerator supports only `MAM_V1`)
