@@ -12,7 +12,7 @@ POST /mam/send
 | Name           | Type   | Required or Optional | Description                                                             |
 | -------------- |--------|----------------------| ----------------------------------------------------------------------- |
 | x-api-key      | string | Optional             | API token for Alfred.                                                   |
-| seed           | string | Required             | Channel root seed. It is an 81-trytes string.                           |
+| seed           | string | Required             | Channel root seed. It is an 81-[trytes](https://docs.iota.org/docs/getting-started/0.1/introduction/ternary) string.                           |
 | message        | string | Required             | Message payload of the MAM packet in ASCII. Arbitrary length string.    |
 | protocol       | string | Required             | The protocol the current request used. Now only `MAM_V1` is supported.  |
 
@@ -22,8 +22,8 @@ POST /mam/send
 {
 	"x-api-key": "3bff60110c9f0e40628031b16dfefe2eb45a6b0c2237b49ef5109f9aa8eb19a8",
 	"data": {
-		"seed": "QBFXQETKSHDYPFUDO9ILVCAVQIXOHXKCECZYFLPBNVIX9JUXQZJE9URQEEUWPWYZOIACTCGZX9IDIODCA",
-		"message": "this is testing message"
+		"seed": "ABFXQETKSHDYPFUDO9ILVCAVQIXOHXKCECZYFLPBNVIX9JUXQZJE9URQEEUWPWYZOIACTCGZX9IDIODCA",
+		"message": "this is message No1"
 	},
 	"protocol": "MAM_V1"
 }
@@ -43,20 +43,19 @@ POST /mam/send
 
 ```json
 {
-	"bundle_hash": "KDDZYLEUAFQGNZRU9GIXCW9GDSVWQDEXYHEBUKPHNVGHTHIG9INQALJSBVPHSBLAOKAGYZHQEKKXDVINA",
-	"chid": "9UISEXBYMDSXOHRRWBHAFOI9TLEZZCOQXTQO9KVBDGGHCP9ITEOQRAGUKXWFTEWLWMUKFLN9IWFFYCXZM",
+	"bundle_hash": "DZUJLFILAFTSZVXWZGVBNSLWTULUHEH9ETGXIWLAEJVAOPGT9C9OKKRVUBRIITCVSUQLGAJFGYBWJGLAA",
+	"chid": "JVYTMGBIWU9NMUKUOVBAVBVW9QMSOOGUK9SB9OMILKMEVHWMPFALZBGPEBRAXESZZKEUGK9QEHAABTOIJ",
 	"msg_id": "IONONZOXVGTNGVEOCXPUI"
-}
-```
+}```
 
 
 ### curl Example
 
 ```shell
 $ curl node.deviceproof.org:5566/mam/send \
-    -X POST \
+    --X POST \
     -H 'Content-Type: application/json' \
-    -d '{"x-api-key": "3bff60110c9f0e40628031b16dfefe2eb45a6b0c2237b49ef5109f9aa8eb19a8","data": {"seed": "QBFXQETKSHDYPFUDO9ILVCAVQIXOHXKCECZYFLPBNVIX9JUXQZJE9URQEEUWPWYZOIACTCGZX9IDIODCA","message": "this is testing message"},"protocol": "MAM_V1"}'
+    -d '{"x-api-key": "3bff60110c9f0e40628031b16dfefe2eb45a6b0c2237b49ef5109f9aa8eb19a8","data": {"seed": "ABFXQETKSHDYPFUDO9ILVCAVQIXOHXKCECZYFLPBNVIX9JUXQZJE9URQEEUWPWYZOIACTCGZX9IDIODCA","message": "This is message No1"},"protocol": "MAM_V1"}'
 ```
 
 ### Errors
