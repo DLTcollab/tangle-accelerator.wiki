@@ -54,7 +54,7 @@ POST /mam/send
 
 ```shell
 $ curl node.deviceproof.org:5566/mam/send \
-    --X POST \
+    -X POST \
     -H 'Content-Type: application/json' \
     -d '{"x-api-key": "3bff60110c9f0e40628031b16dfefe2eb45a6b0c2237b49ef5109f9aa8eb19a8","data": {"seed": "ABFXQETKSHDYPFUDO9ILVCAVQIXOHXKCECZYFLPBNVIX9JUXQZJE9URQEEUWPWYZOIACTCGZX9IDIODCA","message": "This is message No1"},"protocol": "MAM_V1"}'
 ```
