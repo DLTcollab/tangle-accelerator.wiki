@@ -12,7 +12,6 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 
 | Name           | Type    | Description                                                                                                                                                                                                 |
 | -------------- | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| value          | integer | **Optional.** Amount of the IOTA currency will be sent.                                                                                                                                                     |
 | message        | string  | **Optional.** Message of the transaction in Trytes format.                                                                                                                                                  |
 | message_format | string  | **Optional.** Treating `message` field as specified format. Can be one of `ascii` or `trytes`. Default: `ascii`                                                                                              |
 | tag            | string  | **Optional.** Tag of transactions into several classifications. Tag is 27-[trytes](https://docs.iota.org/docs/dev-essentials/0.1/references/tryte-alphabet) characters, e.g. `POWEREDBYTANGLEACCELERATOR9`. |
@@ -22,7 +21,6 @@ All inputs are optional, tangle-accelerator would still send a transaction even 
 
 ```json
 {
-  "value": 0,
   "message": "ZBCDKDTCFDTCSCEAQCMDEAHDPCBDVC9DTCRAPCRCRCTC9DTCFDPCHDCDFD",
   "tag": "POWEREDBYTANGLEACCELERATOR9",
   "address": "POWEREDBYTANGLEACCELERATOR9999999999999999999999999999999999999999999999999999999"
